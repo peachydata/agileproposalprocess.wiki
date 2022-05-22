@@ -7,7 +7,9 @@
 4. **How Culture Enables This Process:**
 
 5. **Why Flexibility Matters:**
+
 6. **The Core Process:**
+
 7. **People & Roles:**
-8. **Information Flow:**
-9. **Collaboration:**
+
+8. **Information Flow & Collaboration:**
