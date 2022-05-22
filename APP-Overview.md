@@ -13,3 +13,6 @@
 7. **People & Roles:**
 
 8. **Information Flow & Collaboration:**
+
+What to avoid:
+https://expansive.com/hero-syndrome-in-the-workplace/#:~:text=by%20Expansive%20%7C%20Hero%20Syndrome,help%20people%20all%20the%20same.
