@@ -29,7 +29,7 @@ Flexibility matters because if you can't pivot into a position to capture an opp
 
 8. **Information Flow & Collaboration:**
 
-**What to avoid:**
+9. **What to avoid:**
 * Unserveyable Silos
 * Dependencies
 * Invalidated or internally-validated Assumptions
