@@ -17,7 +17,7 @@ Contributions and content creation can be intimidating for people that are not u
 
 Flexibility matters because if you can't pivot into a position to capture an opportunity -- you will lose it; what do they say? "Carpe Diem"... or "Seize the Day". Every day the defense space gets much more competitive. Thankfully, compared to commercially-focused businesses, the competition is much more narrow, it takes years to acquire all of the goofy "requirements" that make a company eligible to provide services to the government. But more and more hungry companies are being spun up to capitalize on consistent government work. Staying sharp and acquiring a potential missed opportunity could provide runway if you lose the expected win a month or so down the road.
 
-6. **The Core Process:**
+6. **The Core Process:** 
 
 7. **People & Roles:**
 * Business Development / Market Research
