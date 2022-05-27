@@ -1,4 +1,4 @@
-1. **Problem Statement:** Depending on the size and scope of a proposal, legacy processes often leave a lot to be desired. Legacy processes are overly rigid and they promote outputs rather than outcomes. They have redundant roles, cost more money, and promote arbitrary silos of information. "Did you check the box yet to get to the next stage?" Rather than, "How close are we to telling a story that matters?" 
+1. **Problem Statement:** Depending on the size and scope of a proposal, legacy processes often leave a lot to be desired. Legacy proposal processes often promote outputs rather than outcomes by prioritizing arbitrary steps regardless of the situation or status of the proposal. They have redundant roles, cost more money, and promote arbitrary silos of information. "Did you check the box yet to get to the next stage?" Rather than, "How close are we to telling a story that matters?" Ultimate steps don't determine a great end result; relevant expertise, accurate information, and compliance do.
 
 2. **Vision:** Develop a proposal process that can safely accommodate change while being a joyful experience; something that looks more like the software we build rather than the legacy systems we deprecate. The MVP will probably work for small to midsize _traditional government proposals_ and _non-traditional government proposals_ (e.g. SBIRs, BAAs, OTAs, etc) that stand to benefit from a more flexible process to prioritize PWIN and success over generic stages. This process will promote decentralization and "shared context" over silos and "SME" dependencies.
 
@@ -19,8 +19,9 @@ Flexibility matters because if you can't pivot into a position to capture an opp
 
 6. **The Core Process:** 
 
-7. **People & Roles:**
-* Business Development / Market Research
+7. **Functions:**
+* Business Development
+* Market Researcher
 * Capture
 * Proposal Manager
 * Technical Writer
