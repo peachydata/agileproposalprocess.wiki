@@ -9,13 +9,9 @@ Step 2: Focus on the proposal outcomes, and develop a sharp decomposition proces
 Step 3: Be very deliberate about writing down and sharing market research data. This market research data should be converted into the Win Themes, Ghost Themes, and the overarching "Proposal Vision". It should be fused to generate what is traditionally referred to as the proposal "probability of win" or "PWIN".
 Step 4: Develop a Strategy for the proposal. Assign roles and initial responsibilities. Develop a visual proposal roadmap that serves as the "source of truth" for all proposal participants.
 
-4. **How Culture Enables This Process:** 
+4. **How Culture Enables This Process:** Contributions and content creation can be intimidating for people that are not used to working in collaborative environments. Everyone's voice matters and the environment must be considered "safe". Why? Because, if the environment isn't safe, the people that potentially have the most context could feel too reserved or challenged to contribute, which leads to a lower quality submission and a poor experience that reduces the quality of input from the most qualified personnel for a given area. 
 
-Contributions and content creation can be intimidating for people that are not used to working in collaborative environments. Everyone's voice matters and the environment must be considered "safe". Why? Because, if the environment isn't safe, the people that potentially have the most context could feel too reserved or challenged to contribute, which leads to a lower quality submission and a poor experience that reduces the quality of input from the most qualified personnel for a given area. 
-
-5. **Why Flexibility Matters:**
-
-Flexibility matters because if you can't pivot into a position to capture an opportunity -- you will lose it; what do they say? "Carpe Diem"... or "Seize the Day". Every day the defense space gets much more competitive. Thankfully, compared to commercially-focused businesses, the competition is much more narrow, it takes years to acquire all of the goofy "requirements" that make a company eligible to provide services to the government. But more and more hungry companies are being spun up to capitalize on consistent government work. Staying sharp and acquiring a potential missed opportunity could provide runway if you lose the expected win a month or so down the road.
+5. **Why Flexibility Matters:** Flexibility matters because if you can't pivot into a position to capture an opportunity -- you will lose it; what do they say? "Carpe Diem"... or "Seize the Day". Every day the defense space gets much more competitive. Thankfully, compared to commercially-focused businesses, the competition is much more narrow, it takes years to acquire all of the goofy "requirements" that make a company eligible to provide services to the government. But more and more hungry companies are being spun up to capitalize on consistent government work. Staying sharp and acquiring a potential missed opportunity could provide runway if you lose the expected win a month or so down the road.
 
 6. **The Core Process:** 
 
